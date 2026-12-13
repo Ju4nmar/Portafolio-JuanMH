@@ -1,5 +1,37 @@
 export const PROJECTS = [
   {
+    id: "trazo",
+    title: "TRAZO",
+    category: "Gestión de obras",
+    image: "/assets/imagenes/trazo.webp",
+    summary:
+      "Los equipos de construcción asignan tareas y registran avances con fotos. Cada cliente puede consultar el progreso de su obra.",
+    description:
+      "Aplicación web para empresas de construcción que centraliza la gestión de obras y tareas. Permite asignar responsables, definir prioridades y fechas de entrega, documentar avances con fotos y archivos, y compartir el seguimiento de cada obra con el cliente desde el celular o el escritorio.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+    ],
+    features: [
+      "Roles de administrador, empleado y cliente",
+      "Gestión de obras, tareas y responsables",
+      "Prioridades, vencimientos y seguimiento de avances",
+      "Flujo de entrega, revisión y aprobación de tareas",
+      "Comentarios, historial, fotos y documentos privados",
+      "Vistas de lista, tablero y calendario",
+      "Plantillas reutilizables y duplicación de tareas",
+      "Notificaciones de actividad",
+      "Seguimiento para clientes e informes imprimibles",
+      "Diseño responsive",
+    ],
+    github: "https://github.com/Ju4nmar/trazo",
+    demo: "https://trazo-app-woad.vercel.app/",
+  },
+  {
     id: "alertbxt",
     title: "AlertBxt",
     category: "Proyecto de grado",
@@ -30,37 +62,5 @@ export const PROJECTS = [
     ],
     github: "https://github.com/Ju4nmar/alertbxt",
     demo: "https://alertbxt.web.app/login",
-  },
-  {
-    id: "trazo",
-    title: "TRAZO",
-    category: "Desarrollo Web",
-    image: "/assets/imagenes/trazo.webp",
-    summary:
-      "Plataforma web para gestionar obras, coordinar tareas y compartir avances con equipos de construcción y clientes.",
-    description:
-      "Aplicación web para empresas de construcción que centraliza la gestión de obras y tareas. Permite asignar responsables, definir prioridades y fechas de entrega, documentar avances con fotos y archivos, y compartir el seguimiento de cada obra con el cliente desde el celular o el escritorio.",
-    technologies: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Supabase",
-      "PostgreSQL",
-    ],
-    features: [
-      "Roles de administrador, empleado y cliente",
-      "Gestión de obras, tareas y responsables",
-      "Prioridades, vencimientos y seguimiento de avances",
-      "Flujo de entrega, revisión y aprobación de tareas",
-      "Comentarios, historial, fotos y documentos privados",
-      "Vistas de lista, tablero y calendario",
-      "Plantillas reutilizables y duplicación de tareas",
-      "Notificaciones de actividad",
-      "Seguimiento para clientes e informes imprimibles",
-      "Diseño responsive",
-    ],
-    github: "https://github.com/Ju4nmar/trazo",
-    demo: "https://trazo-app-woad.vercel.app/",
   },
 ];

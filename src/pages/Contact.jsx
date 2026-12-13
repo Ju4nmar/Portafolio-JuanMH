@@ -6,7 +6,6 @@ export default function Contact() {
   return (
     <section id="contacto">
       <div className="container">
-        <span className="section-tag centered">Contacto</span>
         <h2>Contáctame</h2>
         <p className="section-subtitle">
           Escríbeme si quieres hablar sobre alguno de mis proyectos, una oportunidad laboral o

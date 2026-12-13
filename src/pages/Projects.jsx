@@ -6,10 +6,9 @@ export default function Projects() {
   return (
     <section id="proyectos">
       <div className="container">
-        <span className="section-tag centered">Lo que he construido</span>
         <h2>Mis Proyectos</h2>
         <p className="section-subtitle">
-          Proyectos en los que he trabajado durante mi formación como Ingeniero de Sistemas.
+          Aplicaciones web para coordinar obras y mantener informadas a las comunidades residenciales.
         </p>
 
         <div className="projects">

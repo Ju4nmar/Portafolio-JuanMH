@@ -4,10 +4,11 @@ import RoleRotator from "../components/RoleRotator";
 import HeroPortrait from "../components/HeroPortrait";
 import { PROJECTS } from "../data/projects";
 import { SKILL_CATEGORIES } from "../data/skills";
+import { SITE } from "../data/siteConfig";
 
 const ROLES = [
-  "Desarrollador Web",
-  "Estudiante de Ingeniería de Sistemas",
+  SITE.role,
+  SITE.tagline,
   "Entusiasta de la seguridad informática",
 ];
 
@@ -41,18 +42,12 @@ export default function Home() {
           </p>
 
           <p>
-            Soy estudiante de Ingeniería de Sistemas y desarrollador de software. Me apasiona
-            crear aplicaciones web modernas, aprender nuevas tecnologías y desarrollar soluciones
-            que realmente aporten valor.
+            Desarrollo aplicaciones web con React, Next.js y TypeScript. Me encargo de la interfaz,
+            la lógica del servidor y el diseño de las bases de datos.
           </p>
 
           <div className="hero-actions">
-            <Link to="/proyectos" className="btn">
-              Ver proyectos
-              <i className="fas fa-arrow-right"></i>
-            </Link>
-
-            <Link to="/contacto" className="btn btn-outline">
+            <Link to="/contacto" className="btn">
               Escríbeme
               <i className="fa-solid fa-paper-plane"></i>
             </Link>

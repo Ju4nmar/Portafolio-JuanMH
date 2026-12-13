@@ -2,8 +2,8 @@ export const SITE = {
   name: "Juan Martín Hernández",
   shortName: "Juan Hernández",
   initials: "JMH",
-  role: "Desarrollador de Software",
-  tagline: "Desarrollador Full-Stack en formación",
+  role: "Desarrollador web full stack",
+  tagline: "Estudiante de Ingeniería de Sistemas",
   email: "juanmar960722@outlook.com",
   cvUrl:
     "https://1drv.ms/b/c/223e641e7dd3c6b8/EbKcpHi-9zNFgsZf72nczOYBXaWIStgiwA2qwzH3W0K7yw?e=JDXOs6",

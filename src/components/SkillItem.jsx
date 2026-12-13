@@ -7,9 +7,9 @@ export default function SkillItem({ name, icon }) {
     <div
       ref={ref}
       className={`skill-item${isVisible ? " visible" : ""}`}
-      data-skill={name}
     >
-      <i className={icon}></i>
+      <i className={icon} aria-hidden="true"></i>
+      <span>{name}</span>
     </div>
   );
 }

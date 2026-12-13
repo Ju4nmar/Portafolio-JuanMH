@@ -2,7 +2,7 @@ import Reveal from "../components/Reveal";
 
 const INFO_ITEMS = [
   { icon: "fas fa-user-graduate", title: "Formación", value: "Ingeniería de Sistemas" },
-  { icon: "fas fa-code", title: "Especialidad", value: "Desarrollo Web" },
+  { icon: "fas fa-code", title: "Especialidad", value: "Desarrollo web full stack" },
   { icon: "fas fa-shield-halved", title: "Interés", value: "Seguridad Informática" },
   { icon: "fas fa-lightbulb", title: "Aprendizaje", value: "Constante y autodidacta" },
 ];
@@ -15,25 +15,25 @@ export default function About() {
           <Reveal className="about-text">
             <span className="section-tag">Sobre mí</span>
 
-            <h2>Desarrollador de Software e Ingeniería de Sistemas</h2>
+            <h2>Desarrollador web full stack</h2>
 
             <p>
-              Soy estudiante de Ingeniería de Sistemas con una fuerte pasión por el desarrollo de
-              software, el desarrollo web y la seguridad informática. Disfruto crear aplicaciones
-              funcionales, aprender nuevas tecnologías y enfrentar desafíos que me permitan crecer
-              profesionalmente.
+              Estudio Ingeniería de Sistemas y desarrollo aplicaciones web. Me gusta
+              trabajar en todo el proceso, desde diseñar una pantalla hasta definir cómo se
+              guardan los datos y quién puede consultarlos.
             </p>
 
             <p>
-              Durante mi formación he trabajado con tecnologías como HTML, CSS, JavaScript, PHP,
-              MySQL, Angular, Java y React, desarrollando proyectos académicos y personales
-              enfocados en ofrecer soluciones reales.
+              En TRAZO usé Next.js y Supabase para que cada persona pueda seguir una obra
+              desde su rol. El equipo registra avances con fotos, el administrador revisa las
+              entregas y el cliente consulta el progreso.
             </p>
 
             <p>
-              Mi objetivo es seguir fortaleciendo mis habilidades técnicas, participar en
-              proyectos innovadores y aportar soluciones de calidad mediante código limpio y
-              buenas prácticas de desarrollo.
+              En AlertBxt, mi proyecto de grado, trabajé con Angular, Node.js y MySQL para
+              facilitar la comunicación entre residentes y administradores de conjuntos
+              residenciales. Me interesa especialmente la seguridad de estas aplicaciones,
+              desde la autenticación hasta los permisos de cada usuario.
             </p>
           </Reveal>
 

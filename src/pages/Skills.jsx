@@ -6,11 +6,9 @@ export default function Skills() {
   return (
     <section id="habilidades">
       <div className="container">
-        <span className="section-tag centered">Stack tecnológico</span>
         <h2>Habilidades</h2>
         <p className="section-subtitle">
-          Herramientas y lenguajes que he usado en proyectos académicos y personales durante mi
-          formación como Ingeniero de Sistemas.
+          Tecnologías que he usado en TRAZO, AlertBxt y otros proyectos académicos y personales.
         </p>
 
         {SKILL_CATEGORIES.map((group, index) => (
